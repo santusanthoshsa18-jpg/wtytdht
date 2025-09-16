@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCB Team Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Royal Challengers Bangalore</h1>
+        <nav>
+            <ul>
+                <li><a href="#players">Players</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#fan-zone">Fan Zone</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="intro">
+        <h2>Welcome to the RCB Fan Site!</h2>
+        <p>Follow your favorite IPL team - Royal Challengers Bangalore. Get all updates about players, match schedules, and more.</p>
+    </section>
+
+    <section id="players">
+        <h2>Team Players - 2025</h2>
+        <div class="player-grid">
+            <div class="player-card">
+                <h3>Virat Kohli</h3>
+                <p>Role: Batsman</p>
+            </div>
+            <div class="player-card">
+                <h3> Jithesh Sharama</h3>
+                <p>Role: Batsman</p>
+            </div>
+            <div class="player-card">
+                <h3>Phil Salt</h3>
+                <p>Role: Batsman</p>
+            </div>
+            <div class="player-card">
+                <h3>Yash Dayal</h3>
+                <p>Role: Bowler</p>
+            </div>
+            <div class="player-card">
+                <h3>Rajat Patidar</h3>
+                <p>Role: Batsman  (Captain)</p>
+            </div>
+            <!-- Add more players as needed -->
+        </div>
+    </section>
+
+    <section id="schedule">
+        <h2>Match Schedule</h2>
+        <ul>
+            <li>RCB vs MI - 1st Oct 2025</li>
+            <li>RCB vs CSK - 5th Oct 2025</li>
+            <li>RCB vs KKR - 10th Oct 2025</li>
+        </ul>
+    </section>
+
+    <section id="news">
+        <h2>Latest News</h2>
+        <p>Coming soon: Match previews, player interviews, and more!</p>
+    </section>
+
+    <section id="fan-zone">
+        <h2>Fan Poll</h2>
+        <p>Who is your favorite RCB player?</p>
+        <form id="poll-form">
+            <input type="radio" name="player" value="Kohli"> Virat Kohli<br>
+            <input type="radio" name="player" value="Salt"> Phil Salt<br>
+            <input type="radio" name="player" value="Rajat"> Rajat Patidar<br>
+            <button type="submit">Vote</button>
+        </form>
+        <p id="poll-result"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 RCB Fan Club</p>
+    </footer>
+
+    <script>
+        document.getElementById("poll-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const selected = document.querySelector('input[name="player"]:checked');
+    if (selected) {
+        document.getElementById("poll-result").textContent = `Thanks for voting for ${selected.value}!`;
+    } else {
+        document.getElementById("poll-result").textContent = "Please select a player to vote.";
+    }
+});
+
+    </script>
+</body>
+</html>
